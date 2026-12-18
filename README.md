@@ -52,11 +52,11 @@ From: 11 December 2026 - To: 18 December 2026
 
 Total Time: 5 hrs 7 mins
 
-Unknown      1 hrs 41 mins         ████████▒░░░░░░░░░░░░░░░░   33.01 %
-Markdown     1 hrs 8 mins          █████▓░░░░░░░░░░░░░░░░░░░   22.03 %
-Typst        0 hrs 56 mins         ████▓░░░░░░░░░░░░░░░░░░░░   18.16 %
-Rust         0 hrs 20 mins         █▓░░░░░░░░░░░░░░░░░░░░░░░   06.54 %
-Python       0 hrs 17 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   05.50 %
+Unknown      2 hrs 5 mins          ██████████░░░░░░░░░░░░░░░   40.53 %
+Markdown     1 hrs 13 mins         ██████░░░░░░░░░░░░░░░░░░░   23.63 %
+Typst        0 hrs 56 mins         ████▓░░░░░░░░░░░░░░░░░░░░   18.28 %
+Rust         0 hrs 20 mins         █▓░░░░░░░░░░░░░░░░░░░░░░░   06.52 %
+Python       0 hrs 17 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   05.49 %
 ```
 
 <!--END_SECTION:wakatime-->
