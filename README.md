@@ -50,13 +50,13 @@ Total time spent in editors (WakaTime): 2670 hrs 2 mins
 ```typc
 From: 23 December 2026 - To: 29 December 2026
 
-Total Time: 6 hrs 0 mins
+Total Time: 5 hrs 47 mins
 
-Python       1 hrs 55 mins         ████████░░░░░░░░░░░░░░░░░   32.00 %
-Unknown      1 hrs 50 mins         ███████▓░░░░░░░░░░░░░░░░░   30.66 %
-Typst        1 hrs 15 mins         █████▒░░░░░░░░░░░░░░░░░░░   20.76 %
-Markdown     0 hrs 37 mins         ██▓░░░░░░░░░░░░░░░░░░░░░░   10.36 %
-Html         0 hrs 9 mins          ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.50 %
+Unknown      1 hrs 57 mins         ████████▒░░░░░░░░░░░░░░░░   33.80 %
+Python       1 hrs 19 mins         █████▓░░░░░░░░░░░░░░░░░░░   22.82 %
+Typst        1 hrs 15 mins         █████▒░░░░░░░░░░░░░░░░░░░   21.56 %
+Markdown     0 hrs 53 mins         ████░░░░░░░░░░░░░░░░░░░░░   15.37 %
+Html         0 hrs 9 mins          ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.60 %
 ```
 
 <!--END_SECTION:wakatime-->
